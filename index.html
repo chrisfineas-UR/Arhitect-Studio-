@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arhitect Studio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="style1.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  
+  <header class="navbar">
+    <div class="nav-content">
+      <a href="#acasa" class="logo">Arhitect<span>Studio</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#servicii">Servicii</a></li>
+        </ul>
+      </nav>
+      <button class="btn-contract" id="contractBtn">Contract</button>
+    </div>
+  </header>
+
+
+  <section id="acasa" class="hero">
+    <div class="hero-container">
+      <div class="hero-left">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80" alt="Modern Architecture" class="hero-image">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-right">
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">Arhitectură<br>Modernă</h1>
+          <p class="hero-subtitle">Transformăm viziuni în realitate</p>
+          <a href="#servicii" class="explore-btn">
+            <span>Explorează</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicii" class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">Servicii Arhitectură</h2>
+      <div class="services">
+        <div class="card fade-in">
+          <h3>Proiectare Case</h3>
+          <p>Planuri detaliate pentru case moderne și eficiente energetic, adaptate stilului și nevoilor tale.</p>
+          <button class="btn-details open-modal" data-service="proiectare">Detalii</button>
+        </div>
+        <div class="card fade-in">
+          <h3>Design Interior</h3>
+          <p>Soluții estetice și practice pentru spații interioare unice care reflectă personalitatea ta.</p>
+          <button class="btn-details open-modal" data-service="design">Detalii</button>
+        </div>
+        <div class="card fade-in">
+          <h3>Consultanță Urbanistică</h3>
+          <p>Asistență completă pentru reglementări, autorizații și documentație urbanistică.</p>
+          <button class="btn-details open-modal" data-service="consultanta">Detalii</button>
+        </div>
+        <div class="card fade-in">
+          <h3>Renovări</h3>
+          <p>Transformăm clădirile vechi în spații moderne și funcționale, păstrând caracterul lor.</p>
+          <button class="btn-details open-modal" data-service="renovari">Detalii</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<div id="modal-servicii" class="modal">
+  <div class="modal-content large animate-modal">
+    <span class="close">&times;</span>
+    <h2>Serviciile Noastre</h2>
+    <div class="service-details">
+      <div class="service-item">
+        <h3>🏠 Proiectare Case</h3>
+        <p>Plan complet de proiectare, incluzând arhitectură, structură și instalații.</p>
+        <p><strong>Preț:</strong> de la <span class="price">70 €/m²</span></p>
+      </div>
+
+      <div class="service-item">
+        <h3>🔨 Renovări</h3>
+        <p>Transformăm clădiri vechi în spații moderne și eficiente energetic.</p>
+        <p><strong>Preț:</strong> de la <span class="price">50 €/m²</span></p>
+      </div>
+
+      <div class="service-item">
+        <h3>📋 Acte și Autorizații</h3>
+        <p>Consultanță completă pentru obținerea documentelor de la primărie.</p>
+        <p><strong>Preț:</strong> de la <span class="price">1000 € / proiect</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-explore" class="modal fullscreen">
+  <div class="modal-content fullscreen-content animate-modal">
+    <span class="close">&times;</span>
+    <h2>Galerie Arhitectură Modernă</h2>
+    <p>Explorează proiectele noastre în detaliu</p>
+
+    <div class="explore-gallery">
+      <div class="explore-item">
+        <img src="https://images.unsplash.com/photo-1503428593586-e225b39bddfe?w=1600" alt="Casă modernă exterior">
+        <p>Casă modernă - design exterior</p>
+      </div>
+      <div class="explore-item">
+        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=1600" alt="Interior minimalist">
+        <p>Living minimalist - combinație alb & lemn</p>
+      </div>
+      <div class="explore-item">
+        <img src="https://images.unsplash.com/photo-1486308510493-aa64833634ef?w=1600" alt="Baie modernă">
+        <p>Baie modernă cu finisaje premium</p>
+      </div>
+      <div class="explore-item">
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1600" alt="Bucătărie deschisă">
+        <p>Bucătărie open-space cu accente industriale</p>
+      </div>
+      <div class="explore-item">
+        <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?w=1600" alt="Exterior casă vacanță">
+        <p>Casă de vacanță la munte - vedere panoramică</p>
+      </div>
+      <div class="explore-item">
+        <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=1600" alt="Casă urbană">
+        <p>Design urban - casă contemporană</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div id="modal-contact" class="modal">
+  <div class="modal-content animate-modal">
+    <span class="close">&times;</span>
+    <h2>Contact</h2>
+    <p>Email: contact@arhitectstudio.ro<br>Telefon: +40 123 456 789</p>
+    <div class="socials">
+      <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+      <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+      <a href="#"><i class="fab fa-linkedin fa-2x"></i></a>
+    </div>
+  </div>
+</div>
+
+<script defer src="script.js"></script>
+
+<div id="modal-contact" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Contact</h2>
+    <p>Email: contact@arhitectstudio.ro<br>Telefon: +40 123 456 789</p>
+    <div class="socials">
+      <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+      <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+      <a href="#"><i class="fab fa-linkedin fa-2x"></i></a>
+    </div>
+  </div>
+</div>
+
+  <div id="modal-contact" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Contact</h2>
+      <p>Email: contact@arhitectstudio.ro<br>Telefon: +40 123 456 789<br><br>Urmărește-ne pe rețelele sociale:</p>
+      <div class="socials" style="justify-content: center; margin-top: 25px;">
+        <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+        <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+        <a href="#"><i class="fab fa-linkedin fa-2x"></i></a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
